@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CMIS | Student Marks</title>
+  <link rel="stylesheet" href="E:\Edi Globel web Devlopment\New folder\second\project 2\frontend\src\css\style.css">
+</head>
+<body>
+
+<header class="cmis-header">
+  <span class="system-name">CMIS – Student Marks</span>
+</header>
+
+<div class="cmis-wrapper">
+
+  <aside class="cmis-sidebar">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="courses.html">Courses</a>
+    <a href="marks.html">Marks</a>
+    <a href="fees.html">Fees</a>
+  </aside>
+
+  <main class="cmis-content">
+    <h2>Student Marks Details</h2>
+
+    <p>
+      Enter your Roll Number or Student ID to view
+      subject-wise academic performance.
+    </p>
+
+    <div class="cmis-form">
+      <label>Student ID / Roll Number</label>
+      <input type="text" placeholder="Enter ID">
+      <button type="button">Search Marks</button>
+    </div>
+<tbody id="marksTableBody"></tbody>
+
+    
+  </main>
+
+</div>
+
+<footer class="cmis-footer">
+  © 2026 CMIS
+</footer>
+<script src="../src/js/marks.js"></script>
+</body>
+</html>

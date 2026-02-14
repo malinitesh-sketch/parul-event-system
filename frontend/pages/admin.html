@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard | CMIS</title>
+
+  <!-- MAIN CSS -->
+<link rel="stylesheet" href="E:\Edi Globel web Devlopment\New folder\second\project 2\frontend\src\css\style.css">
+
+  <!-- OPTIONAL: GOOGLE FONT -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body class="admin-body">
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="admin-navbar">
+    <div class="nav-left">
+      <h2>CMIS</h2>
+    </div>
+    <div class="nav-right">
+      <span>Admin Panel</span>
+    </div>
+  </header>
+
+  <!-- ===== LAYOUT ===== -->
+  <div class="admin-layout">
+
+    <!-- ===== SIDEBAR ===== -->
+    <aside class="admin-sidebar">
+      <ul>
+        <li class="active">Dashboard</li>
+        <li>Students</li>
+        <li>Courses</li>
+        <li>Logout</li>
+      </ul>
+    </aside>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main class="admin-content">
+
+      <div class="content-header">
+        <h3>Registered Students</h3>
+        <p>All students registered through the CMIS system</p>
+      </div>
+
+      <!-- TABLE CARD -->
+      <div class="table-card">
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Student Name</th>
+              <th>Email</th>
+              <th>Registered Date</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+
+          <tbody id="studentTable">
+            <!-- DATA FROM BACKEND -->
+          </tbody>
+        </table>
+      </div>
+
+    </main>
+
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="admin-footer">
+    © 2026 College Management Information System
+  </footer>
+
+  
+
+<script src="E:\Edi Globel web Devlopment\New folder\second\project 2\frontend\src\js\admin.js"></script>
+</body>
+</html>

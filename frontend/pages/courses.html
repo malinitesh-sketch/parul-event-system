@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CMIS | Course Details</title>
+ <link rel="stylesheet" href="E:\Edi Globel web Devlopment\New folder\second\project 2\frontend\src\css\style.css">
+</head>
+<body>
+
+<header class="cmis-header">
+  <span class="system-name">CMIS – Course Details</span>
+</header>
+
+<div class="cmis-wrapper">
+
+  <aside class="cmis-sidebar">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="courses.html">Courses</a>
+    <a href="marks.html">Marks</a>
+    <a href="fees.html">Fees</a>
+  </aside>
+
+  <main class="cmis-content">
+    <h2>Available Courses</h2>
+
+    <p>
+      This section provides detailed information about the courses
+      offered by the college including duration, department and fees.
+    </p>
+
+    <input type="text" placeholder="Search by course or department">
+
+    <table>
+  <thead>
+    <tr>
+      <th>Course Name</th>
+      <th>Duration</th>
+      <th>Department</th>
+      <th>Fees</th>
+    </tr>
+  </thead>
+  <tbody id="courseTableBody">
+    <!-- Backend data will load here -->
+  </tbody>
+</table>
+  </main>
+
+</div>
+
+<footer class="cmis-footer">
+  © 2026 CMIS
+</footer>
+<script src="../js/courses.js"></script>
+
+</body>
+</html>
